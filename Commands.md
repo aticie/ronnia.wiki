@@ -8,4 +8,5 @@ Here's the list of commands that you can use. You can use these on Twitch and os
 
 
 ❌ : Not yet available
+
 ✅ : Ready to use!

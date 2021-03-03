@@ -1,4 +1,4 @@
-Here's the list of commands that you can use. You can use these on Twitch and osu private chat:
+Here's the list of commands that you can use. You can use these on either Twitch or osu! private chat:
 
 - ✅ `!help`: Redirects you to this page!
 - ✅ `!echo` or `!feedback`: Toggles visibility of feedback message to Twitch chat.

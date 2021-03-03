@@ -1,7 +1,7 @@
 Here's the list of commands that you can use. You can use these on Twitch and osu private chat:
 
 - ✅ `!help`: Redirects you to this page!
-- ✅ `!echo`: Toggles visibility of feedback message to Twitch chat.
+- ✅ `!echo` or `!feedback`: Toggles visibility of feedback message to Twitch chat.
 - ✅ `!disable`: Disable requests when you don't want it.
 - ✅ `!enable`: Enable requests back.
 - ❌ `!subonly`: Only accept map requests from subs. [ETA: 14 March 2021]

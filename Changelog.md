@@ -1,8 +1,10 @@
 ## 2021-03-22
-- Added Dockerfile
-- Added osu! and twitch user ids to database along with usernames. (To combat username changes)
-- Added checks for if the username changed. (On a daily basis)
-- Added basic tests for database.
+### Added
+- Beatmap status (Ranked, Approved ...) to request text.
+- Dockerfile support
+- Added osu! and twitch user ids to the database along with usernames. (To combat username changes)
+- Checks for if the username changed. (Daily)
+- Basic tests for the database.
 
 ## 2021-03-04
 

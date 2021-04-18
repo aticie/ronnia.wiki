@@ -7,7 +7,7 @@ Here's the list of commands that you can use. You can use these on either Twitch
 - ✅ `!sr {min}-{max}`: Accept maps within certain sr rating.
   - Ex: `!sr 5.5-6.5` will only show beatmaps within 5.5 and 6.5 sr rating.
 - ❌ `!subonly`: Only accept map requests from subs. (This setting is toggled when you execute this command.)
-- ❌ `!register <twitch_username>`: Register your twitch channel. [ETA: ???]
+- ❌ `!register <twitch_username>`: Register your twitch channel. [ETA: Will be available on website soon!]
 
 
 ❌ : Not yet available

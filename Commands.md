@@ -6,7 +6,7 @@ Here's the list of commands that you can use. You can use these on either Twitch
 - ✅ `!enable`: Enable requests back.
 - ❌ `!sr {min}-{max}`: Accept maps within certain sr rating. [ETA: Will be available on website]
 - ❌ `!subonly`: Only accept map requests from subs. [ETA: Will be available on website]
-- ❌ `!register <twitch_username>`: Register your twitch channel. [ETA: ???] (Only accepted from osu! private chat)
+- ❌ `!register <twitch_username>`: Register your twitch channel. [ETA: ???]
 
 
 ❌ : Not yet available
